@@ -1,4 +1,4 @@
-# Hello, I'm DijitalTark
+# Hello, I'm Luke Bowlin
 Welcome to my networking lab. I use this space to document my transition from the military into the IT sector, with a primary focus on networking.
 
 ### 🛠️ On the Bench
